@@ -1,0 +1,30 @@
+# Root files
+/*
+!/.gitignore
+!/README.md
+!/LICENSE
+!/requirements.txt
+
+# Required scripts
+!/globals.py
+!/producepatches.py
+!/merge_patches.py
+!/filter_patches.py
+!/prepare_csv.py
+!/prep_val_ids.py
+!/run_training_final.py
+
+# Source directories
+!/tinynas/
+!/utils/
+!/code_generator/
+
+# Data directory
+!/data/
+/data/*
+!/data/.gitkeep
+
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
