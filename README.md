@@ -6,7 +6,7 @@
 
    Note: The project was developed and tested on Windows with an NVIDIA GPU and an Intel CPU. Some package versions differ from those used in the original project due to compatibility requirements.
 
-1. Place the `drone_data_kapiti` folder inside the `data` directory in the project root. Additionally, place the following files directly inside the `data` directory:
+1. Prepare and place the `drone_data_kapiti` folder inside the `data` directory (follow the same structure as in Sciebo) in the project root. Additionally, place the following files directly inside the `data` directory:
 
    - `data_split_train_test_5folds_10repeats.csv`
    - `dataframe_dry_season_biomass.csv`
